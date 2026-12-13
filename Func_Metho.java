@@ -17,15 +17,25 @@ public class Func_Metho {
         //     return a*b ;
         // }
 
-        public static void printFactorial(int n ){
+        // public static void printFactorial(int n ){
 
-            int factorial = 1;
+        //     int factorial = 1;
 
-            for (int i=n;i>=1;i--){
-                factorial = factorial * i;
+        //     for (int i=n;i>=1;i--){
+        //         factorial = factorial * i;
+        //     }
+        //     System.out.println(factorial);
+        //     return;
+        // }
+
+
+        public static void checkEven(int n){
+            if(n%2==0){
+                System.out.println("It is even number");
             }
-            System.out.println(factorial);
-            return;
+            else {
+                System.out.println("It is not even number");
+            }
         }
 
 
@@ -53,7 +63,12 @@ public class Func_Metho {
 
         int n = sc.nextInt();
 
-        printFactorial(n);
+        // printFactorial(n);
+
+
+        // 4th function
+
+        checkEven(n);
     }
 }
 
