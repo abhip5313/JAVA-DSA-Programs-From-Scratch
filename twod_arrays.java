@@ -13,17 +13,17 @@ public class twod_arrays {
         Scanner sc = new Scanner(System.in);
 
 
-        int rows = sc.nextInt();
-        int cols = sc.nextInt();
+        // int rows = sc.nextInt();
+        // int cols = sc.nextInt();
 
-        int [][] numbers = new int[rows][cols];
+        // int [][] numbers = new int[rows][cols];
 
-        for(int i=0;i<rows;i++){
-            for(int j=0;j<cols;j++){
-                numbers[i][j] = sc.nextInt();
+        // for(int i=0;i<rows;i++){
+        //     for(int j=0;j<cols;j++){
+        //         numbers[i][j] = sc.nextInt();
 
-            }
-        }
+        //     }
+        // }
 
         // // op
         // for(int i=0;i<rows;i++){
@@ -36,14 +36,21 @@ public class twod_arrays {
 
         // For finding x in arrray
 
-        int x = sc.nextInt();
+        // int x = sc.nextInt();
 
-        for(int i=0;i>rows;i++){
-            for(int j=0;i<cols;j++)
-                if(numbers[i][j] == x){
-                    System.out.println("X is found at index : " + i + " "+ j);
-                }
-        }
+        // for(int i=0;i>rows;i++){
+        //     for(int j=0;i<cols;j++)
+        //         if(numbers[i][j] == x){
+        //             System.out.println("X is found at index : " + i + " "+ j);
+        //         }
+        // }
+
+
+
+        // Practice Quetions
+
+
+        
          
     }
 }
